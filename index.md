@@ -2,8 +2,6 @@
 layout: default
 ---
 
-### Bio
-
 Hi, I’m Ayaka Naganuma. I’m a Ph.D. student in the [Interdisciplinary Program in Urban Design and Planning](https://sites.uw.edu/urbdpphd/) at the [University of Washington](https://www.washington.edu/). As a member of the [Urban Infrastructure Lab](https://uil.be.uw.edu/people/ayaka-naganuma/), I study infrastructure governance and finance. I’m advised by [Daniel Abramson](https://urbdp.be.uw.edu/people/dan-abramson/), [Rachel Berney](https://urbdp.be.uw.edu/people/rachel-berney/), and [Jan Whittington](https://urbdp.be.uw.edu/people/jan-whittington/). My doctoral studies are supported by a scholarship from the [Japan Student Services Organization (JASSO)](https://www.jasso.go.jp/en/).
 
 I study how urban and coastal communities adapt to climate change and recover from natural hazard disasters. My work combines quantitative and qualitative methods with spatial and policy analysis.
