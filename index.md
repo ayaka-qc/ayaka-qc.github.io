@@ -2,19 +2,15 @@
 layout: default
 ---
 
-Hi! I am Ayaka Naganuma, a master's student in [Public and International Affairs at the University of Ottawa](https://www.uottawa.ca/faculty-social-sciences/public-international-affairs), and an incoming PhD student in [Urban Design and Planning at the University of Washington](https://sites.uw.edu/urbdpphd/). 
+### Bio
 
-My research focuses on climate adaptation, disaster recovery, and community resilience in urban and coastal communities. I am especially interested in how planning and policy can support communities facing climate- and disaster-related risks, including decisions around staying, relocating, retreating, or rebuilding.
+Hi, I’m Ayaka Naganuma. I’m a Ph.D. student in the [Interdisciplinary Program in Urban Design and Planning](https://sites.uw.edu/urbdpphd/) at the [University of Washington](https://www.washington.edu/). As a member of the [Urban Infrastructure Lab](https://uil.be.uw.edu/people/ayaka-naganuma/), I study infrastructure governance and finance. I’m advised by [Daniel Abramson](https://urbdp.be.uw.edu/people/dan-abramson/), [Rachel Berney](https://urbdp.be.uw.edu/people/rachel-berney/), and [Jan Whittington](https://urbdp.be.uw.edu/people/jan-whittington/). My doctoral studies are supported by a scholarship from the [Japan Student Services Organization (JASSO)](https://www.jasso.go.jp/en/).
 
-Using mixed-methods approaches, including quantitative, qualitative, spatial, and policy analysis, I aim to produce evidence that supports equitable and data-driven urban planning.
+I study how urban and coastal communities adapt to climate change and recover from natural hazard disasters. My work combines quantitative and qualitative methods with spatial and policy analysis.
 
-**My current research interests include:**
+My current research interests include pre-disaster recovery planning for communities at risk of earthquakes and tsunamis along the Pacific Ring of Fire. I’m particularly interested in how collective action shapes relocation and reconstruction, how community land trusts influence long-term land use, and how social networks support communication during disasters.
 
-- Climate adaptation and disaster recovery
-- Community resilience and long-term rebuilding
-- Risk perception, relocation decision-making, and post-relocation well-being
-- Equitable planning for communities deciding whether to stay, relocate, retreat, or rebuild
-- Environmental justice and evidence-based urban planning for coastal and disaster-prone communities
+I earned my M.A. in [Public and International Affairs](https://www.uottawa.ca/faculty-social-sciences/public-international-affairs) from the University of Ottawa. My previous work has examined [climate risk perceptions](https://doi.org/10.20965/jdr.2026.p0676) and the [right to stay](https://doi.org/10.20965/jdr.2026.p0665) in Kiribati and the Marshall Islands, as well as [life satisfaction after relocation](https://doi.org/10.20965/jdr.2026.p0729) in the Maldives.
 
 <a href="/assets/files/CV/Ayaka_Naganuma_CV_2026.pdf" class="btn">📄 CV (Last updated: Sep 2026)</a>
 
